@@ -1,5 +1,7 @@
 # Nintendo Wishlist Card
 
+[![Open your Home Assistant instance and open this repository in the Marketplace.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=custom-cards&repository=nintendo-wishlist-card&category=plugin)
+
 [![MIT license](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![hacs_badge](https://img.shields.io/badge/HACS-Default-orange.svg)](https://github.com/custom-components/hacs)
 
 A card that displays Nintendo Switch games that are on sale from your wish list.
@@ -7,6 +9,8 @@ A card that displays Nintendo Switch games that are on sale from your wish list.
 | Cover Art                                                                                                               | Background Art                                                                                                                    |
 | ----------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | <img src="https://github.com/custom-cards/nintendo-wishlist-card/raw/master/cover-art.png" alt="Cover Art" width="300"> | <img src="https://github.com/custom-cards/nintendo-wishlist-card/raw/master/background-art.png" alt="Background Art" width="300"> |
+
+<!-- ha-marketplace:exclude-start -->
 
 ## Install
 
@@ -30,6 +34,8 @@ cards:
     title: Switch Wishlist
     image_style: boxart
 ```
+
+<!-- ha-marketplace:exclude-end -->
 
 ## Configuration
 
